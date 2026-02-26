@@ -1,0 +1,153 @@
+---
+// Beneficios Component
+---
+
+<section
+  class="beneficios relative w-full bg-black pt-[60px] pb-[80px] md:pt-[80px] md:pb-[80px] lg:pt-[120px] lg:pb-[320px] overflow-hidden"
+  id="beneficios"
+>
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1420px] relative z-10"
+  >
+    {/* Header */}
+    <div class="mb-16 reveal-up">
+      <h2
+        class="text-white font-serif font-normal text-[34px] leading-[48px] md:text-[38px] lg:text-[38px] lg:leading-normal w-full"
+      >
+        Diseño, orden y respaldo para desarrollar tu franquicia
+      </h2>
+    </div>
+
+    {/* Slider / Grid Container */}
+    <div
+      class="swiper mySwiperBeneficios reveal-up delay-100 pb-[40px] md:pb-[60px] lg:pb-0"
+    >
+      <div class="swiper-wrapper">
+        {/* Card 1 */}
+        <div class="swiper-slide h-auto">
+          <div class="flex items-start gap-4 h-full">
+            <div class="flex-shrink-0 pt-[6px]">
+              <img
+                src="/imagenes/LineaPunto.png"
+                alt="Icono"
+                class="w-[8px] h-[75px] object-contain"
+              />
+            </div>
+            <div class="flex flex-col">
+              <h4
+                class="text-white font-sans text-[18px] font-[800] leading-[24px] mb-[20px]"
+              >
+                Una marca con <br class="hidden lg:block" />identidad clara
+              </h4>
+              <p
+                class="text-white font-sans text-[17px] font-normal leading-normal"
+              >
+                Reno no sigue tendencias: construye un lenguaje propio. Eso se
+                traduce en reconocimiento, posicionamiento y valor de marca en
+                cada plaza donde está presente.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Card 2 */}
+        <div class="swiper-slide h-auto">
+          <div class="flex items-start gap-4 h-full">
+            <div class="flex-shrink-0 pt-[6px]">
+              <img
+                src="/imagenes/LineaPunto.png"
+                alt="Icono"
+                class="w-[8px] h-[75px] object-contain"
+              />
+            </div>
+            <div class="flex flex-col">
+              <h4
+                class="text-white font-sans text-[18px] font-[800] leading-[24px] mb-[20px]"
+              >
+                Modelo pensado para crecer con orden
+              </h4>
+              <p
+                class="text-white font-sans text-[17px] font-normal leading-normal"
+              >
+                La franquicia individual Reno está diseñada para operar con
+                procesos definidos, acompañamiento constante y una estructura
+                que prioriza la calidad por sobre el volumen.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Card 3 */}
+        <div class="swiper-slide h-auto">
+          <div class="flex items-start gap-4 h-full">
+            <div class="flex-shrink-0 pt-[6px]">
+              <img
+                src="/imagenes/LineaPunto.png"
+                alt="Icono"
+                class="w-[8px] h-[75px] object-contain"
+              />
+            </div>
+            <div class="flex flex-col">
+              <h4
+                class="text-white font-sans text-[18px] font-[800] leading-[24px] mb-[20px]"
+              >
+                Diseño como <br class="hidden lg:block" />diferencial real
+              </h4>
+              <p
+                class="text-white font-sans text-[17px] font-normal leading-normal"
+              >
+                No se trata solo de vender amoblamientos, sino de ofrecer
+                experiencias de diseño. Esto permite trabajar con un público que
+                valora, elige y recomienda.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Card 4 */}
+        <div class="swiper-slide h-auto">
+          <div class="flex items-start gap-4 h-full">
+            <div class="flex-shrink-0 pt-[6px]">
+              <img
+                src="/imagenes/LineaPunto.png"
+                alt="Icono"
+                class="w-[8px] h-[75px] object-contain"
+              />
+            </div>
+            <div class="flex flex-col">
+              <h4
+                class="text-white font-sans text-[18px] font-[800] leading-[24px] mb-[20px]"
+              >
+                Acompañamiento <br class="hidden lg:block" />integral
+              </h4>
+              <p
+                class="text-white font-sans text-[17px] font-normal leading-normal"
+              >
+                Desde la puesta en marcha del showroom hasta la operatoria
+                diaria, el franquiciado cuenta con soporte comercial, diseño,
+                capacitación y posventa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Pagination (ProgressBar) */}
+      <div
+        class="swiper-pagination swiper-pagination-bene lg:hidden !top-auto !bottom-0 left-0 w-full h-[3px] bg-white/20 [&_.swiper-pagination-progressbar-fill]:bg-white transition-all duration-300"
+      >
+      </div>
+    </div>
+  </div>
+
+  {/* Large Background Logo */}
+  <div
+    class="absolute bottom-0 left-0 w-full pointer-events-none z-[0] flex justify-center items-end"
+  >
+    <img
+      src="/imagenes/logoBeneficios.png"
+      alt="Reno Logo Background"
+      class="w-full max-w-[1920px] object-contain object-bottom"
+    />
+  </div>
+</section>

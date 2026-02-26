@@ -1,0 +1,90 @@
+---
+// Contacto Component
+---
+
+<section
+  class="contacto pt-0 pb-[80px] lg:pb-[160px] bg-white overflow-hidden px-0"
+  id="contacto"
+>
+  {/* Top Banner Image - Full Width */}
+  <div class="w-full mb-[50px] md:mb-[80px] lg:mb-[120px] reveal-up">
+    <img
+      src="/imagenes/foto_form.jpg"
+      alt="Reno Cocinas"
+      class="w-full h-auto object-cover max-h-[400px] lg:max-h-[600px] rounded-none"
+    />
+  </div>
+
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1130px] md:max-w-[590px] lg:max-w-[1130px]"
+  >
+    <div
+      class="flex flex-col lg:flex-row justify-between items-center gap-12 lg:gap-24"
+    >
+      {/* Left Column: Text */}
+      <div class="w-full lg:w-[55%] flex flex-col items-start reveal-right">
+        <h2
+          class="text-[#231F20] font-serif font-normal text-[34px] leading-[48px] md:text-[38px] lg:text-[56px] lg:leading-[66px] mb-6 lg:mb-8 w-full"
+        >
+          Cuando el diseño<br class="hidden lg:block" /> es auténtico, la<br
+            class="hidden lg:block"
+          /> decisión es natural.
+        </h2>
+        <p
+          class="text-black font-sans text-[16px] md:text-[17px] font-normal leading-relaxed w-full"
+        >
+          Completá el formulario y conocé el modelo de franquicia Reno.
+        </p>
+      </div>
+
+      {/* Right Column: Form */}
+      <div
+        class="w-full lg:w-[45%] flex justify-start lg:justify-end reveal-left delay-200 mt-8 lg:mt-0"
+      >
+        {/* HubSpot script container with tailored Figma styles */}
+        <div
+          class="form-container w-full max-w-full lg:max-w-[590px]
+                [&_fieldset]:max-w-full
+                [&_.hs-form-field]:mb-[12px]
+                [&_label]:font-sans [&_label]:text-[12px] [&_label]:text-[#716a62] [&_label]:mb-[2px] [&_label]:block [&_label]:font-normal
+                
+                [&_input[type='text']]:w-full [&_input[type='email']]:w-full [&_input[type='tel']]:w-full [&_input[type='number']]:w-full [&_textarea]:w-full [&_select]:w-full
+                
+                /* Input Styles - Underline only */
+                [&_input]:border-0 [&_input]:border-b [&_input]:border-[#cccccc] hover:[&_input]:border-black [&_input]:bg-transparent [&_input]:py-[4px] [&_input]:px-0 [&_input]:font-sans [&_input]:text-black [&_input]:text-[14px]
+                focus:[&_input]:outline-none focus:[&_input]:border-black placeholder:[&_input]:text-[#716a62]
+                
+                /* Select Styles */
+                [&_select]:border-0 [&_select]:border-b [&_select]:border-[#cccccc] hover:[&_select]:border-black [&_select]:bg-transparent [&_select]:py-[4px] [&_select]:px-0 [&_select]:font-sans [&_select]:text-black [&_select]:text-[14px] focus:[&_select]:outline-none
+                
+                /* Textarea Styles */
+                [&_textarea]:border-0 [&_textarea]:border-b [&_textarea]:border-[#cccccc] hover:[&_textarea]:border-black [&_textarea]:bg-transparent [&_textarea]:py-[4px] [&_textarea]:px-0 [&_textarea]:font-sans [&_textarea]:text-black [&_textarea]:text-[14px] focus:[&_textarea]:outline-none [&_textarea]:resize-none [&_textarea]:h-[30px]
+                
+                /* Submit Button Styles - Pill shape, transparent background */
+                [&_.hs-button]:bg-transparent [&_.hs-button]:text-black [&_.hs-button]:border [&_.hs-button]:border-black [&_.hs-button]:rounded-full [&_.hs-button]:py-[10px] [&_.hs-button]:px-[35px] [&_.hs-button]:font-sans [&_.hs-button]:font-[700] [&_.hs-button]:text-[12px] [&_.hs-button]:uppercase [&_.hs-button]:tracking-widest [&_.hs-button]:cursor-pointer [&_.hs-button]:transition-all [&_.hs-button]:mt-[15px] [&_.hs-button]:w-auto [&_.hs-button]:shadow-none hover:[&_.hs-button]:bg-black hover:[&_.hs-button]:text-white
+                
+                /* Error Msgs */
+                [&_.hs-error-msgs]:list-none [&_.hs-error-msgs]:p-0 [&_.hs-error-msgs]:text-red-500 [&_.hs-error-msgs]:text-[11px] [&_.hs-error-msgs]:mt-[2px]
+                
+                /* 2 columns layout for Nombre and Apellido */
+                [&>form>fieldset]:w-full [&>form>fieldset]:flex [&>form>fieldset]:gap-[4%]
+                [&_.hs-firstname]:w-[48%] [&_.hs-firstname]:mb-0
+                [&_.hs-lastname]:w-[48%] [&_.hs-lastname]:mb-0"
+        >
+          <script
+            charset="utf-8"
+            type="text/javascript"
+            src="//js.hsforms.net/forms/embed/v2.js"
+            is:inline></script>
+          <script is:inline>
+            hbspt.forms.create({
+              region: "na1",
+              portalId: "8325100",
+              formId: "016429ed-6ef8-44fa-9174-13868c19001c",
+            });
+          </script>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

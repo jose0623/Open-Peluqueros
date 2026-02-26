@@ -1,0 +1,62 @@
+---
+// Galeria Component
+---
+
+<section
+  class="galeria bg-black py-[80px] lg:py-[120px] w-full overflow-hidden"
+  id="galeria"
+>
+  {/* Header Text */}
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1140px] mb-[50px] md:mb-[80px]"
+  >
+    <div class="text-center w-full max-w-[800px] mx-auto reveal-up">
+      <h2
+        class="text-white font-serif font-normal text-[34px] leading-[48px] md:text-[38px] lg:text-[38px] lg:leading-[48px] mb-4 md:mb-6"
+      >
+        Espacios que inspiran
+      </h2>
+      <p
+        class="text-white font-sans text-[16px] md:text-[18px] font-normal leading-relaxed"
+      >
+        Cada showroom Reno está pensado como una experiencia. Ambientes amplios,
+        materiales protagonistas y una estética donde el diseño se vive, no se
+        explica.
+      </p>
+    </div>
+  </div>
+
+  {/* Slider Fullwidth */}
+  <div class="w-full relative reveal-up delay-100">
+    <div class="swiper mySwiperGaleria w-full">
+      <div class="swiper-wrapper">
+        {
+          [1, 2, 3, 4, 5, 6].map((i) => (
+            <div class="swiper-slide w-full">
+              <picture>
+                <source
+                  media="(max-width: 767px)"
+                  srcset={`/imagenes/movil/galeria${i}.jpg`}
+                />
+                <img
+                  src={`/imagenes/galeria${i}.jpg`}
+                  alt={`Galeria ${i}`}
+                  class="w-full h-auto min-h-[350px] md:min-h-[500px] object-cover block"
+                />
+              </picture>
+            </div>
+          ))
+        }
+      </div>
+
+      {/* Navigation Bar */}
+      <div class="w-full relative mt-0 pt-[20px] md:pt-[30px]">
+        {/* Progress Bar */}
+        <div
+          class="swiper-pagination galeria-pagination absolute top-0 left-0 w-full h-[1px] bg-white/20 [&_.swiper-pagination-progressbar-fill]:bg-white transition-all duration-300"
+        >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

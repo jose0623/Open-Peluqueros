@@ -1,0 +1,112 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Natural Depot Franquicias" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&family=Jost:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  </head>
+  <body class="font-sans text-text antialiased bg-white overflow-x-hidden">
+    <slot />
+    
+    <!-- Swiper JS -->
+    <script is:inline src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="/js/script.js" is:inline></script>
+  </body>
+</html>
+
+<style is:global>
+  /* Global Styles para Rebranding Reno */
+  @font-face {
+      font-family: "Test Tiempos Headline";
+      src: url("/font/TestTiemposHeadline-Regular-BF66457a508e31a.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+  }
+  @font-face {
+      font-family: "Test Tiempos Headline";
+      src: url("/font/TestTiemposHeadline-Semibold-BF66457a509040b.otf") format("opentype");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+  }
+  @font-face {
+      font-family: "Nunito Sans";
+      src: url("/font/Nunito-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+  }
+  @font-face {
+      font-family: "Nunito Sans";
+      src: url("/font/Nunito-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+  }
+  @font-face {
+      font-family: "Nunito Sans";
+      src: url("/font/Nunito-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+  }
+  @font-face {
+      font-family: "Nunito Sans";
+      src: url("/font/Nunito-SemiBoldItalic.ttf") format("truetype");
+      font-weight: 600;
+      font-style: italic;
+      font-display: swap;
+  }
+
+  /* Reveal Animations Global Styles */
+  .reveal-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+  }
+  .reveal-up.active {
+      opacity: 1;
+      transform: translateY(0);
+  }
+  .reveal-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.8s ease-out;
+  }
+  .reveal-left.active {
+      opacity: 1;
+      transform: translateX(0);
+  }
+  .delay-100 { transition-delay: 100ms; }
+  .delay-200 { transition-delay: 200ms; }
+  .delay-300 { transition-delay: 300ms; }
+  .delay-400 { transition-delay: 400ms; }
+  
+  /* Separator override global */
+  hr.section-separator {
+    border-top: 2px solid theme('colors.primary'); /* #f4b102 */
+    opacity: 1;
+    margin: 0;
+    width: 100%;
+  }
+</style>

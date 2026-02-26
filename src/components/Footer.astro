@@ -1,0 +1,85 @@
+---
+// Footer Component
+---
+
+<footer
+  class="site-footer w-full bg-black relative overflow-hidden"
+  id="footer"
+>
+  {/* Top Image: foto_footer.jpg */}
+  <div class="w-full">
+    <img
+      src="/imagenes/foto_footer.jpg"
+      alt="Reno locales"
+      class="w-full h-auto object-cover block"
+    />
+  </div>
+
+  {/* Main Footer Content */}
+  <div class="relative w-full pt-[80px] lg:pt-[120px] pb-[80px] z-10">
+    {/* Background Watermark */}
+    <div
+      class="absolute inset-x-0 bottom-0 w-full h-full bg-[url('/imagenes/back_footer.png')] bg-contain bg-bottom bg-no-repeat z-0 pointer-events-none"
+    >
+    </div>
+
+    <div
+      class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1140px] relative z-10 flex flex-col items-center text-center"
+    >
+      <h2
+        class="text-white font-serif font-normal text-[34px] leading-[44px] md:text-[38px] lg:text-[38px] lg:leading-[48px] mb-6 reveal-up"
+      >
+        Cuando el diseño es verdadero, el negocio trasciende
+      </h2>
+
+      <p
+        class="text-white font-sans text-[17px] md:text-[18px] font-normal leading-relaxed mb-10 w-full text-center reveal-up delay-100"
+      >
+        Sumarte a Reno es elegir una franquicia donde el diseño no es un
+        recurso, sino una forma de hacer.
+      </p>
+
+      <a
+        href="#contacto"
+        class="inline-flex items-center justify-center gap-3 text-white font-sans text-[14px] font-bold tracking-[1px] py-[15px] px-[40px] border border-white hover:bg-white hover:text-black transition-colors duration-300 rounded-[30px] reveal-up delay-200 uppercase mb-[60px] md:mb-[100px]"
+      >
+        QUIERO MI FRANQUICIA
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          class="transition-transform group-hover:translate-x-1"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+
+      {/* Bottom Bar integrated inside main area */}
+      <div
+        class="w-full flex flex-col md:flex-row items-center justify-between gap-6 reveal-up"
+      >
+        {/* Left: Logo */}
+        <div class="flex-shrink-0">
+          <img
+            src="/imagenes/logofooter.png"
+            alt="Reno"
+            class="h-[30px] md:h-[40px] w-auto opacity-80"
+          />
+        </div>
+
+        {/* Right: Copy */}
+        <div class="text-center md:text-right">
+          <p class="text-white/60 font-sans text-[14px] m-0">
+            Reno. Todos los derechos reservados 2026.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

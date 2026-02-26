@@ -1,0 +1,159 @@
+---
+// Header Component
+---
+
+<header
+  class="absolute top-0 left-0 w-full z-[1000] pt-[15px] pb-5 px-[20px] md:px-[40px] lg:px-[60px] xl:px-[80px] 2xl:px-[30px] bg-transparent"
+>
+  <nav class="w-full max-w-[1720px] mx-auto flex items-center justify-between">
+    {/* Logo */}
+    <a class="block max-w-[100px] md:max-w-[120px] lg:max-w-[140px]" href="./">
+      <img class="w-full h-auto" src="/imagenes/logo.png" alt="Reno Logo" />
+    </a>
+
+    {/* Mobile Toggle */}
+    <button
+      id="mobile-menu-btn"
+      class="lg:hidden relative z-20 border-none outline-none p-0 ml-auto flex flex-col justify-center items-center gap-[6px]"
+      type="button"
+      aria-label="Toggle navigation"
+    >
+      <span class="block w-[28px] h-[2px] bg-white transition-all origin-center"
+      ></span>
+      <span class="block w-[28px] h-[2px] bg-white transition-all origin-center"
+      ></span>
+      <span class="block w-[28px] h-[2px] bg-white transition-all origin-center"
+      ></span>
+    </button>
+
+    {/* Links (Right aligned on Desktop) */}
+    <ul class="hidden lg:flex ml-auto items-center justify-end gap-6 xl:gap-8">
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#nosotros">Conócenos</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#beneficios">Beneficios</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#datos">Datos</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#locales">Locales</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#diferencial">Diferencial</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#video">Video</a>
+      </li>
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide hover:opacity-70 transition-opacity"
+          href="#pasos">Paso a paso</a>
+      </li>
+      {/* Último ítem como botón (Contacto) */}
+      <li>
+        <a
+          class="text-white font-sans text-[14px] xl:text-[15px] font-normal tracking-wide border border-white rounded-[30px] px-6 py-2.5 hover:bg-white hover:text-black transition-all"
+          href="#contacto">Contacto</a>
+      </li>
+    </ul>
+
+    {/* Mobile Menu Links (Hidden by default, toggled via JS) */}
+    <div
+      id="mobile-menu"
+      class="hidden absolute top-full left-0 right-0 bg-black/95 backdrop-blur-md p-[40px_20px] z-[999] flex-col gap-5 border-t border-gray-800"
+    >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#nosotros">Conócenos</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#beneficios">Beneficios</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#datos">Datos</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#locales">Locales</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#diferencial">Diferencial</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#video">Video</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center hover:opacity-80"
+        href="#pasos">Paso a paso</a
+      >
+      <a
+        class="text-white font-sans text-[18px] md:text-[20px] font-normal text-center border border-white rounded-[30px] px-8 py-3 mt-4 hover:bg-white hover:text-black transition-all mx-auto"
+        href="#contacto">Contacto</a
+      >
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Simple Mobile Menu Toggle
+  const btn = document.getElementById("mobile-menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  const spans = btn?.querySelectorAll("span");
+
+  if (btn && menu) {
+    btn.addEventListener("click", () => {
+      const isExpanded = menu.classList.contains("flex");
+
+      if (isExpanded) {
+        menu.classList.add("hidden");
+        menu.classList.remove("flex");
+        // Reset hamburger
+        if (spans) {
+          spans[0].style.transform = "none";
+          spans[1].style.opacity = "1";
+          spans[2].style.transform = "none";
+        }
+      } else {
+        menu.classList.remove("hidden");
+        menu.classList.add("flex");
+        // Animate hamburger to X
+        if (spans) {
+          spans[0].style.transform = "translateY(8px) rotate(45deg)";
+          spans[1].style.opacity = "0";
+          spans[2].style.transform = "translateY(-8px) rotate(-45deg)";
+        }
+      }
+    });
+
+    const links = menu.querySelectorAll("a");
+    links.forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.add("hidden");
+        menu.classList.remove("flex");
+        if (spans) {
+          spans[0].style.transform = "none";
+          spans[1].style.opacity = "1";
+          spans[2].style.transform = "none";
+        }
+      });
+    });
+  }
+</script>

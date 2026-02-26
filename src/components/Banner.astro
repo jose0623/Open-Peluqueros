@@ -1,0 +1,66 @@
+---
+// Banner Component
+---
+
+<section
+  class="banner relative w-full h-[100vh] min-h-[600px] flex flex-col justify-end pb-12 md:pb-12 lg:pb-12"
+>
+  {/* Background Image Container with Gradient Overlay */}
+  <div class="absolute inset-0 w-full h-full -z-10 bg-black">
+    <picture>
+      {/* Mobile Background */}
+      <source
+        media="(max-width: 767px)"
+        srcset="/imagenes/movil/back_header.jpg"
+      />
+      {/* Desktop/Tablet Background */}
+      <img
+        src="/imagenes/back_header.jpg"
+        alt="Reno Diseño Interior"
+        class="w-full h-full object-cover"
+      />
+    </picture>
+    {
+      /* Subtle Dark Overlay just enough for text readability without darkening the whole image */
+    }
+    <div class="absolute inset-0 bg-black/20"></div>
+  </div>
+
+  {/* Content (Bottom Left Aligned) */}
+  <div
+    class="w-full max-w-[1720px] mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-[80px] 2xl:px-[30px] text-left relative z-10"
+  >
+    <div class="w-full max-w-[800px] xl:max-w-[1000px]">
+      {/* Main Title - Serif */}
+      <h1
+        class="mb-5 md:mb-6 reveal-up text-white font-serif font-semibold text-[32px] leading-[44px] md:text-[40px] lg:text-[48px] lg:leading-[60px] tracking-tight"
+      >
+        Una franquicia donde el diseño es protagonista
+      </h1>
+
+      {/* Subtitle - Sans Serif */}
+      <p
+        class="mb-8 md:mb-10 banner-text reveal-up delay-100 text-[#e6e6e6] font-sans text-[16px] md:text-[18px] lg:text-[20px] font-normal leading-[1.6] max-w-[800px]"
+      >
+        Sumarte a Reno es invertir en una marca donde cada espacio expresa
+        diseño, calidad y una forma de vivir. Una franquicia pensada para
+        quienes buscan <strong class="font-bold text-white"
+          >algo más que un negocio</strong
+        >.
+      </p>
+
+      {/* CTA Button */}
+      <a
+        href="#contacto"
+        class="inline-flex items-center justify-center gap-3 lg:gap-4 text-white font-sans text-[13px] md:text-[15px] font-bold tracking-[2px] uppercase py-[14px] px-[30px] md:px-[40px] lg:px-[45px] rounded-[40px] border border-white hover:bg-white hover:text-black transition-all duration-300 reveal-up delay-200 group"
+      >
+        QUIERO MI FRANQUICIA
+        <img
+          src="/imagenes/flecha.png"
+          alt="Flecha"
+          class="w-[20px] md:w-[24px] h-auto object-contain transition-transform duration-300 group-hover:translate-x-1 group-hover:invert"
+        />
+      </a>
+    </div>
+  </div>
+</section>

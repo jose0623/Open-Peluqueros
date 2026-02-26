@@ -1,0 +1,72 @@
+---
+// Nosotros Component
+---
+
+<section
+  class="nosotros relative w-full bg-black py-[60px] md:py-[80px] lg:py-[320px] overflow-hidden"
+  id="nosotros"
+>
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1420px] relative z-10"
+  >
+    <div
+      class="flex flex-wrap lg:flex-nowrap items-center w-full gap-10 lg:gap-20 relative"
+    >
+      {
+        /* Decorative Frame Line (Spans across middle, masked by image and text) */
+      }
+      <div
+        class="hidden lg:block absolute -top-[30px] -bottom-[30px] left-[25%] right-[25%] border border-[#404040] z-[0]"
+      >
+      </div>
+
+      {/* Left Column: Image (55%) */}
+      <div class="w-full lg:w-[55%] relative max-w-[840px] z-10">
+        {/* Main Image */}
+        <div
+          class="relative w-full aspect-[4/3] lg:aspect-auto overflow-hidden"
+        >
+          <img
+            src="/imagenes/imagenNosotros.jpg"
+            alt="Reno Showroom"
+            class="w-full h-full object-cover reveal-up"
+          />
+        </div>
+      </div>
+
+      {/* Right Column: Text Content (45%) */}
+      <div
+        class="w-full lg:w-[45%] flex flex-col justify-center max-w-[700px] ml-auto lg:pl-[60px] bg-black relative z-10 py-8"
+      >
+        {/* No decorative line per user feedback */}
+
+        <h2
+          class="reveal-up text-white font-serif font-normal text-[34px] leading-[48px] md:text-[36px] lg:text-[38px] lg:leading-[56px] mb-8"
+        >
+          El tiempo pasó.<br class="hidden lg:block" /> La esencia permanece.
+        </h2>
+
+        <p
+          class="text-white font-sans text-[17px] font-normal leading-[25px] mb-6 reveal-up delay-100"
+        >
+          Reno nace en 1956, con una idea clara:
+          <strong class="font-[800] text-white"
+            >diseñar espacios que se vivan y se disfruten.</strong
+          >
+          Desde sus orígenes como taller hasta convertirse en una marca de referencia
+          en amoblamientos, ha sido un camino sostenido por el detalle, la calidad
+          y el valor de cada proceso.
+        </p>
+
+        <p
+          class="text-white font-sans text-[17px] font-normal leading-[25px] reveal-up delay-200"
+        >
+          Hoy, con presencia sólida, franquicias activas y una identidad
+          consolidada, Reno es garantía de prestigio, materiales nobles y una
+          forma única de hacer las cosas. Cada proyecto es distinto. Cada cocina
+          que fabricamos habla por sí sola.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

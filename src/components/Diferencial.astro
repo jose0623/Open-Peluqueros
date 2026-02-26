@@ -1,0 +1,78 @@
+---
+// Diferencial Component
+---
+
+<section
+  class="diferencial relative w-full bg-black py-[80px] lg:py-[160px] overflow-hidden"
+  id="diferencial"
+>
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1420px] relative z-10"
+  >
+    <div
+      class="flex flex-col lg:flex-row items-center w-full gap-10 lg:gap-0 relative"
+    >
+      {/* Left Column: Image (roughly 55%) */}
+      <div class="w-full lg:w-[55%] relative z-10 pr-0 lg:pr-[110px]">
+        {/* Main Image */}
+        <div class="relative w-full overflow-hidden reveal-right">
+          <img
+            src="/imagenes/diferencial.jpg"
+            alt="Diferencial Reno"
+            class="w-full h-auto object-cover block"
+          />
+        </div>
+      </div>
+
+      {/* Right Column: Text Content (roughly 45%) */}
+      <div
+        class="w-full lg:w-[45%] flex flex-col justify-center relative z-10 py-8 lg:py-16 reveal-left"
+      >
+        {/* Decorative Line (Top-Right-Bottom Bracket) */}
+        <div
+          class="hidden lg:block absolute top-0 bottom-0 right-[-20px] left-[-110px] border-t border-r border-b border-white/20 pointer-events-none
+                 after:content-[''] after:absolute after:top-[-1px] after:left-0 after:w-[85%] after:h-[2px] after:bg-black"
+        >
+        </div>
+
+        <div class="relative z-10 pr-0 lg:pr-8">
+          <h2
+            class="text-white font-serif font-normal text-[34px] leading-[48px] md:text-[38px] lg:text-[38px] lg:leading-[48px] mb-6"
+          >
+            El diseño como sistema
+          </h2>
+
+          <p
+            class="text-[#cccccc] font-sans text-[16px] md:text-[17px] font-normal leading-[26px] mb-4"
+          >
+            El mayor diferencial de Reno no es solo lo que se ve, sino cómo está
+            pensado.
+            <br class="hidden lg:block mb-2" />
+            Cada franquicia replica un sistema donde el diseño guía todas las decisiones:
+            desde la fachada hasta la iluminación, desde los materiales hasta el recorrido
+            del cliente.
+            <br class="hidden lg:block mb-2" />
+            Esto genera algo poco común en el mundo de las franquicias: <strong
+              class="text-white font-[800]"
+              >una experiencia coherente, reconocible y deseable</strong
+            >, que eleva la percepción de valor y construye marca a largo plazo.
+            <br class="hidden lg:block mb-2" />
+            Invertir en Reno es formar parte de un universo donde el negocio no compite
+            por precio, sino por identidad.
+          </p>
+
+          <div class="mt-8">
+            <a
+              href="#contacto"
+              class="inline-flex items-center justify-center border border-white text-white bg-transparent hover:bg-white hover:text-black transition-colors duration-300 rounded-full py-[12px] px-[35px] font-sans font-[700] text-[12px] uppercase tracking-widest"
+            >
+              Quiero más info <span class="ml-2 text-[16px] leading-none"
+                >&rarr;</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

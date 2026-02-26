@@ -1,0 +1,44 @@
+---
+// Video Component
+---
+
+<section
+  class="video relative w-full bg-black py-[80px] lg:py-[150px] overflow-hidden"
+  id="video"
+>
+  {/* Fullwidth Background Image */}
+  <div
+    class="absolute inset-x-0 top-[50px] md:top-[80px] w-full h-full bg-[url('/imagenes/sloganVideo.png')] bg-contain bg-top bg-no-repeat z-0 pointer-events-none"
+  >
+  </div>
+
+  <div
+    class="container mx-auto px-[20px] md:px-[40px] lg:px-[60px] xl:px-0 max-w-[1140px] relative z-10 text-center"
+  >
+    {/* Title */}
+    <div class="w-full max-w-[800px] mx-auto mb-[60px] md:mb-[80px] reveal-up">
+      <h2
+        class="text-white font-serif font-normal text-[34px] leading-[48px] md:text-[38px] lg:text-[38px] lg:leading-[48px]"
+      >
+        Descubrí cómo se vive el diseño Reno
+      </h2>
+    </div>
+
+    {/* Video Box */}
+    <div class="w-full max-w-[900px] mx-auto reveal-up delay-100">
+      <div
+        class="relative w-full aspect-video overflow-hidden bg-black shadow-[0_10px_30px_rgba(0,0,0,0.5)] border border-white/10"
+      >
+        <iframe
+          class="absolute top-0 left-0 w-full h-full"
+          src="https://www.youtube.com/embed/iNwXWTxfTyQ?controls=0"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
